@@ -366,10 +366,12 @@ Khung: bếp quê, một bát cơm inox trên nền gạch sát máy, Vèng đ�
 **Ảnh đã duyệt (28/12):** trên Flow, tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `4614f99d-5f2c-4717-9b66-8711bd0d2dbf` (Vèng đứng sau bát cơm inox trong bếp củi, nhìn thẳng máy, mõm ngậm, tai cụp).
 Video: `Keep the exact framing: rustic village kitchen, one steel bowl of rice on the brick floor near the camera, Vèng behind it. Vèng, slim ginger-tan, soft floppy ears folded forward, sniffs the rice with bright eyes, then looks up at the camera and starts speaking within the first second, slow and wise like a little old lady, [GIỌNG VÈNG], nodding on each phrase: "Có thực... mới vực được đạo." Only Vèng speaks. After the line she licks her lips, tail wagging, mouth closed for the last 1.5 seconds. Exactly one bowl. No other dog. No people. No subtitles, no text on screen. 6 seconds.`
 
+**Clip cảnh 9b đã duyệt (29/12, bản làm lại):** 360p, 6 giây, 6 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh `canh_09b_goc.png`). Trên Flow tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `24845d81-a037-4cd5-a42c-c0f21b46ff35`; chưa tải về máy. Dấu ✦ góc dưới phải cần cúp hoặc che. Quanh giây 4,7 miệng há thêm một lần sau khi liếm mép; nếu nghe dư tiếng thì cắt khi ghép.
+
 #### Cảnh 11 (clip 8s) – Slogan + "ỏỏỏ" + Mốc ăn vụng (prompt của chị, chỉnh vị trí bát ngày 28/12)
 Khung đầu: cùng gian bếp và góc máy cảnh 9b; bát inox có cơm ở giữa tiền cảnh; Vèng đứng ngay sau bát; Mốc ở cửa bếp bên phải.
 
-**Ảnh đã duyệt (28/12):** trên Flow, tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `d925acde-66ee-4c1f-8871-5b615e2be071`.
+**Ảnh đã duyệt (29/12, thay ảnh 28/12):** trên Flow, tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `df92125d-b2a6-4519-8c2e-6526a6406a6e` (tên "Edit image adding dog"). Dựng từ khung cuối clip 9b; Mốc xì đứng phía sau bên phải, trước cửa bếp, to gần bằng Vèng (cảnh này không theo tỷ lệ 70-75%), không chạm Vèng.
 - 0,0-1,5: Vèng bước vòng sang phải bát, không chạm bát, rồi đi về phía máy. Mốc đứng ở cửa.
 - 1,5-3,5: Vèng vẫn đi, to dần trong khung, nói "Cuộc đời mà... cứ sống đi... ỏỏỏ!" (ỏ kéo dài, mắt híp vui).
 - 3,5-5,0: Mốc lon ton từ cửa thẳng tới bát ở giữa nền.
