@@ -134,6 +134,20 @@ File này gộp: v9 (file 20) + yêu cầu sửa 10/12 (file 21) + những gì �
 - **GÈ** (chỉ ảnh trong mây, dùng ảnh thật): H1 = `gè mẹ lớn.jpg`, H2 = `gà mẹ 1.jpg` (ngủ ngửa thè lưỡi).
 
 #### 1.2 Giọng
+
+**Giọng nhân vật chuẩn (lấy từ tài khoản kunmankk, 28/12).** Đã chép sang hoaihoai và hoaihet (giọng tên `... (kunmankk)`, mô tả nhân vật giống kunmankk). Bảng phía dưới là câu tả giọng cũ.
+
+| Nhân vật | Giọng gốc Flow | Mô tả giọng đã lưu |
+|---|---|---|
+| Vèng | Leda | Giọng nữ trẻ 12 tuổi, người Tày miền núi Đông Bắc Việt Nam, tinh nghịch. Tươi sáng, nhiều năng lượng. Giọng Bắc trong trẻo. Nói bình thường, nhấn nhá từ ngữ để gây cười, lên giọng khi ngạc nhiên hoặc trêu chọc, cười khúc khích tinh nghịch. Hài hước, cà khịa, hay cãi lém, đáng yêu, như cô gái nói chuyện với bạn bè, không phải người đọc dẫn chuyện. Không máy móc, không giống kể chuyện |
+| Mốc xì | Achird | Giọng nam trẻ miền Bắc Việt Nam, nhanh, láu lỉnh, hay lên giọng khi trêu chọc |
+| Vèng mẹ | Callirrhoe | Giọng nữ trưởng thành miền Bắc Việt Nam, dịu dàng, ấm áp, điềm đạm, nói chậm |
+
+**Tính cách (mô tả nhân vật trên kunmankk):**
+- **Vèng:** chậm rãi, ngây thơ như triết gia, chớp mắt chậm, nghiêng đầu, mặt đơ khi nói câu nghiêm túc, tham ăn và mê ngủ, không bao giờ giận. Tự xưng Vèng.
+- **Mốc xì:** nói nhanh, hay cà khịa, liếc ngang, nhếch mép một bên, tham ăn, trung thành. Tự xưng Mốc xì.
+- **Vèng mẹ:** ấm áp, điềm đạm, hơi nghiêm, nói chậm, nhìn thẳng.
+
 | Nhân vật | Giọng | Cụm đưa vào prompt |
 |---|---|---|
 | Vèng ("Veng nu v2 Tay") | Nữ Tày 22-27 tuổi, miền núi Đông Bắc, sáng, hơi cao, khàn nhẹ, nói nhanh, cà khịa, cười khúc khích | `in a bright, cheeky young Vietnamese woman's voice (22-27, Tay girl from the northeast mountains), slightly husky, fast, playful and expressive` |
@@ -235,7 +249,7 @@ Khung: cận Vèng ngoài ngõ, cổng gỗ cũ nhà Vèng phẳng sau lưng.
 Ảnh (`v10b_veng_can_ngoai_ngo.png`): `[CHUNG] [VÈNG] stands in [NGÕ], close to the camera, head, neck and upper chest only, head filling the upper half of the frame, mouth completely closed. Directly behind her, flat and square to the camera (90 degrees, not angled), [NHÀ VÈNG]. She faces slightly toward the camera as if talking to someone across the lane.`
 **Ảnh đã duyệt (28/12):** trên Flow, tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `bd972070-89bc-4d81-9f2c-a4cd2392b37e` (bản sửa: cổng gỗ hai cánh mở, trụ gạch, tường bao). Dùng chung cho khung cuối 0a và cảnh 0b, 2, 5.
 Video: `Keep the exact framing: close-up of Vèng in a red-brick village lane, the old wooden gate of her tile-roof house flat behind her. Vèng, a slim ginger-tan dog with soft floppy ears folded forward (never upright) and tail curled up over her back, looks left, then right, then straight ahead with wide eyes. Within the first 1.2 seconds she starts speaking, amazed, [GIỌNG VÈNG]: "Ôi Bắc Ninh... to thế á!" Only Vèng speaks. Then she tilts her head and blinks twice, mouth closed for the last 1.5 seconds. No people. No subtitles, no text on screen. 6 seconds.`
-**Clip 0b đã duyệt (28/12):** bản 360p, 6 giây, ảnh khung đầu gốc 0b, giọng tả bằng chữ. Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `db699746-68c6-4ed4-aff6-649839d06ead`; file `docx/tham_chieu/clip_0b_360p.mp4`.
+**Clip 0b đã duyệt (28/12, bản làm lại):** 360p, 6 giây, 6 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh 0b đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `64bbe1e1-aec1-4bc4-a42a-9f6d5b39d1fe`; chưa tải về máy. Góc dưới phải có dấu ✦, cần cúp hoặc che khi ghép. Clip cũ `docx/tham_chieu/clip_0b_360p.mp4` (giọng tả bằng chữ) không dùng nữa.
 
 #### Cảnh 1 (clip 5s) – Mốc: "Ê, con vàng lạ! Ở đâu ra?"
 Khung: máy ở chỗ Vèng, nhìn thẳng cổng tre dưới cây dâu. Mốc đứng giữa lối cổng đang mở, đầu chiếm nửa trên khung. Mép dưới: gáy và tai cụp của Vèng.
@@ -247,6 +261,9 @@ Khung: máy ở chỗ Vèng, nhìn thẳng cổng tre dưới cây dâu. Mốc �
 **Ảnh đã duyệt (28/12):** trên Flow, tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `c0b1f62b-6619-45a9-90fc-7745d963ebf2` (bản sửa: Mốc gần máy, gáy Vèng thấp sát mép dưới).
 Video: `Keep the exact framing: an open bamboo gate under a mulberry tree heavy with dark-red fruit. Mốc xì, a small chunky grey-brindle male puppy with a black muzzle and a red collar, sniffs twice, squinting, then starts speaking within the first second, quick and teasing, [GIỌNG MỐC], rising at the end and tilting his head: "Ê, con vàng lạ! Ở đâu ra?" Only Mốc xì speaks. Vèng, back of her head at the bottom edge, stays silent. After the line he raises one eyebrow and licks his lips, mouth closed for the last second. No people. No subtitles, no text on screen. 5 seconds.`
 
+**Clip cảnh 1 đã duyệt (28/12):** bản 360p, 5 giây, 5 credit. Tạo ở chế độ **Thành phần** (gắn nhân vật `Moc`, giọng `Moc xi (kunmankk)`, kèm ảnh cảnh 1 đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `8273f0e8-5d57-4893-b366-04818b41296b`. Clip này thay clip cũ `docx/tham_chieu/clip_01_360p.mp4` (giọng tả bằng chữ, không dùng nữa); bản mới chưa tải về máy.
+Prompt đã dùng: `Use the uploaded image as the exact framing and set: an open bamboo gate under a mulberry tree heavy with dark-red fruit, the back of Vèng's head and floppy ears at the bottom edge. Mốc xì (the Moc character) stands in the open gateway close to the camera. He sniffs twice, squinting, then starts speaking within the first second in his own saved voice, quick and teasing, rising at the end and tilting his head: "Ê, con vàng lạ! Ở đâu ra?" Only Mốc xì speaks. Vèng stays silent. After the line he raises one eyebrow and licks his lips, mouth closed for the last second. No people. No subtitles, no text on screen.`
+
 #### Cảnh 2 (clip 5s) – Vèng: "Vèng, gái Lạng Sơn. Có gia phả!"
 Ảnh khung: như cảnh 0b.
 - 0,0-0,5: chớp mắt chậm **rồi** hếch cằm.
@@ -255,6 +272,8 @@ Video: `Keep the exact framing: an open bamboo gate under a mulberry tree heavy 
 
 Video: `Keep the exact framing: close-up of Vèng in the brick lane, her old wooden gate flat behind her. Vèng, slim ginger-tan, soft floppy ears folded forward, tail curled over her back, blinks slowly and lifts her chin, then starts speaking within the first second, slow and proud, [GIỌNG VÈNG], pausing between phrases: "Vèng, gái Lạng Sơn. Có gia phả!" On the last words she puffs out her chest and her tail wags once. Only Vèng speaks. After the line a side-eye toward the camera-side gate and one ear twitch, mouth closed for the last second. No other dog visible. No people. No subtitles, no text on screen. 5 seconds.`
 
+**Clip cảnh 2 đã duyệt (28/12):** bản 360p, 5 giây, 5 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh 0b đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `f88e55cf-52fd-4e07-bd63-1203d6e7db3b`; chưa tải về máy. Góc dưới phải có dấu ✦ từ ảnh gốc, cần cúp hoặc che khi ghép.
+
 #### Cảnh 3 (clip 5s) – Mốc: "Chó ta mà cũng gia phả?"
 Ảnh khung: như cảnh 1.
 - 0,0-0,5: phồng má nín cười **cùng lúc** vai rung.
@@ -262,6 +281,8 @@ Video: `Keep the exact framing: close-up of Vèng in the brick lane, her old woo
 - 3,2-5,0: khịt cười 1 tiếng **rồi** ngậm miệng, mắt vẫn cười.
 
 Video: `Keep the exact framing: bamboo gate under the mulberry tree, the back of Vèng's head at the bottom edge. Mốc xì, a small chunky grey-brindle puppy with black muzzle and red collar, cheeks puffed, shoulders shaking, holding back a laugh. He starts speaking within the first second, smirking, [GIỌNG MỐC], stretching "cũng": "Chó ta mà cũng gia phả?" Only Mốc xì speaks. Vèng stays silent. After the line he snorts a short laugh, mouth closed for the last second. No people. No subtitles, no text on screen. 5 seconds.`
+
+**Clip cảnh 3 đã duyệt (28/12):** bản 360p, 5 giây, 5 credit. Chế độ **Thành phần** (nhân vật `Moc`, giọng `Moc xi (kunmankk)`, kèm ảnh cảnh 1 đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `4fe19bab-b567-4bc6-aa08-acb4f5a55e5f`; chưa tải về máy.
 
 #### Cảnh 4 (clip 7s) – "Mẹ Vèng hiền nhất vùng." + mây hồi ức
 Khung: Vèng ngồi thấp ngoài ngõ, nhà Vèng sau lưng, **trời trống phía trên** để ghép mây.
@@ -277,6 +298,9 @@ Khung: Vèng ngồi thấp ngoài ngõ, nhà Vèng sau lưng, **trời trống p
 Video: `Keep the exact framing: Vèng sits in the brick lane in front of her old gate, open sky above. Vèng, slim ginger-tan, soft floppy ears folded forward, tail curled over her back, lifts her head with shining eyes and starts speaking within the first second, softly and proudly, [GIỌNG VÈNG]: "Mẹ Vèng hiền nhất vùng." Only Vèng speaks. After the line she looks up at the sky with a dreamy smile, tail wagging slowly, mouth closed, for two seconds. Then suddenly her eyes go wide, both ears flatten and the smile disappears at the same moment; she freezes, mouth closed until the end. No people. No subtitles, no text on screen. 7 seconds.`
 Mây (ghép, 0 credit): H1 = ảnh thật `gè mẹ lớn.jpg`, H2 = ảnh thật `gà mẹ 1.jpg`. Mây lớn, đặt ở khoảng trời trống.
 
+**Clip cảnh 4 đã duyệt (28/12):** bản 360p, 7 giây, 7 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh cảnh 4 đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `b15b6623-eee0-4fa0-8ae3-40f4e56d1349`; chưa tải về máy.
+**Lưu ý khi ghép:** clip không có nhịp trợn mắt, cụp tai, tắt cười ở 5,0-5,6. Lúc mây vỡ, thêm tiếng "bụp" và phóng to nhanh vào mặt Vèng. Dấu ✦ góc dưới phải cần cúp hoặc che.
+
 #### Cảnh 5 (clip 5s) – "Ngủ thè lưỡi là nghỉ dưỡng!"
 Ảnh khung: như cảnh 0b.
 - 0,0-0,3: lắc đầu thật nhanh như rũ nước.
@@ -284,6 +308,8 @@ Mây (ghép, 0 credit): H1 = ảnh thật `gè mẹ lớn.jpg`, H2 = ảnh thậ
 - 3,2-5,0: gật 1 cái chắc nịch **rồi** liếc về phía Mốc xem có nghe không, ngậm miệng.
 
 Video: `Keep the exact framing: close-up of Vèng in the brick lane, her old wooden gate flat behind her. Vèng shakes her head fast as if shaking off water, then starts speaking within the first second, flustered and a bit shrill but funny, [GIỌNG VÈNG], stressing the last words: "Ngủ thè lưỡi là nghỉ dưỡng!" She lifts her chin while speaking. Only Vèng speaks. After the line one firm nod, then a quick nervous side-glance, mouth closed for the last second. No people. No subtitles, no text on screen. 5 seconds.`
+
+**Clip cảnh 5 đã duyệt (28/12):** bản 360p, 5 giây, 5 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh 0b đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `e046d8bf-2b70-4aa6-9151-3a3dbf6eaffa`; chưa tải về máy. Dấu ✦ góc dưới phải cần cúp hoặc che.
 
 #### Cảnh 6 (clip 4s) – Mốc: "Ơ... ai hỏi đâu?"
 Ảnh khung: như cảnh 1.
@@ -293,6 +319,8 @@ Video: `Keep the exact framing: close-up of Vèng in the brick lane, her old woo
 
 Video: `Keep the exact framing: bamboo gate under the mulberry tree. Mốc xì, small chunky grey-brindle puppy with black muzzle and red collar, blinks twice, confused, tilting his head. He starts speaking within the first second, [GIỌNG MỐC], slow and puzzled, pausing after "Ơ": "Ơ... ai hỏi đâu?" Only Mốc xì speaks. After the line he shrugs and glances sideways, mouth closed for the last second. No people. No subtitles, no text on screen. 4 seconds.`
 
+**Clip cảnh 6 đã duyệt (28/12):** bản 360p, 4 giây, 4 credit. Chế độ **Thành phần** (nhân vật `Moc`, giọng `Moc xi (kunmankk)`, kèm ảnh cảnh 1 đã duyệt). Trên Flow tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `31b4b0a2-a8c0-47d5-bfbd-3dc2de2587cf`; chưa tải về máy.
+
 #### Cảnh 7 (clip 4s) – Cô chủ gọi
 Khung rộng ngõ: Vèng giữa ngõ trước cổng nhà mình, cổng mở.
 **Ảnh đã duyệt (28/12):** trên Flow, tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `178b4efb-511b-4403-a0ec-d23ed449232b` (Vèng đứng, nghiêng người, quay đầu nhìn máy).
@@ -301,6 +329,8 @@ Khung rộng ngõ: Vèng giữa ngõ trước cổng nhà mình, cổng mở.
 - 2,5-4,0: Vèng bước nhanh về cổng.
 
 Video: `Keep the exact framing: wide low shot of the brick lane, Vèng standing in front of her old open wooden gate. Within the first second a natural young woman's voice calls from inside the house, off-screen, stretching "ơi": "Vèng ơi! Ăn cơm!" Only the off-screen woman speaks; Vèng is silent. On the word "cơm" Vèng's floppy ears twitch, she spins toward the gate and trots toward it. No people visible. No subtitles, no text on screen. 4 seconds.`
+
+**Clip cảnh 7 đã duyệt (28/12):** bản 360p, 4 giây, 4 credit. Chế độ **Khung hình** (ảnh cảnh 7 đã duyệt làm khung đầu; Vèng không nói). Trên Flow tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `bf0023a1-c9c3-428c-8d71-52a9da4dc8e2`; chưa tải về máy. Dấu ✦ góc dưới phải cần cúp hoặc che.
 
 #### Cảnh 8 (clip 4s) – "Gia phả... để sau!"
 Khung: cổng nhà Vèng đang mở; chỉ có Vèng.
@@ -312,6 +342,8 @@ Khung: cổng nhà Vèng đang mở; chỉ có Vèng.
 **Ảnh đã duyệt (28/12):** trên Flow, tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `85db349f-125d-44a3-957b-9f959b763a79` (bản sửa: Vèng đứng nghiêng ở ngưỡng cổng, ngoái đầu nhìn máy, cây xanh quanh cổng).
 Video: `Keep the exact framing: the brick lane in front of Vèng's open old wooden gate. Vèng stops at the gate, looks back over her shoulder and starts speaking within the first second, breathless and fast, [GIỌNG VÈNG]: "Gia phả... để sau!" Only Vèng speaks. Then she dashes through the gate into the yard. No other animals. No people. No vehicles. No subtitles, no text on screen. 4 seconds.`
 
+**Clip cảnh 8 đã duyệt (28/12):** bản 360p, 4 giây, 4 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh cảnh 8 đã duyệt). Trên Flow tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `67aa2b90-912c-4cce-a9aa-989347a47ac7`; chưa tải về máy.
+
 #### Cảnh 8b (clip 4s, im) – Mốc đi qua cổng sang nhà Vèng
 Khung: toàn ngõ, cùng hướng máy khung đầu 0a. Cả hai cổng mở.
 - 0,0-1,5: Mốc đã ra khỏi cổng nhà mình, lon ton bước ra giữa ngõ.
@@ -321,6 +353,8 @@ Khung: toàn ngõ, cùng hướng máy khung đầu 0a. Cả hai cổng mở.
 
 Ảnh khung đầu (`v11_moc_qua_cong.png`): dùng ảnh đã duyệt ở trên.
 Video: `Keep the exact framing of the start image: a red-brick village lane, the yellow house with its open wooden gate on the left, a low brick wall, haystack and bamboo gate under a mulberry tree on the right. Mốc xì, a small chunky brindle puppy with a black muzzle and red collar, is already walking out from the bamboo gate; he keeps trotting to the left across the lane and goes in through the open wooden gate. Exactly one dog. No speech, quiet village ambience. No people. No vehicles. No subtitles, no text on screen. 4 seconds.`
+
+**Clip cảnh 8b đã duyệt (28/12):** bản 360p, 4 giây, 4 credit. Chế độ **Khung hình** (ảnh `canh_08b_goc.png` làm khung đầu, không thoại). Trên Flow tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `7eb8ba2e-ce97-4f2d-ab90-77262ec80e3c`; chưa tải về máy. Dấu ✦ góc dưới phải cần cúp hoặc che.
 
 #### Cảnh 9b (clip 6s) – Tục ngữ: "Có thực... mới vực được đạo."
 Khung: bếp quê, một bát cơm inox trên nền gạch sát máy, Vèng đứng sau bát nhìn máy.
