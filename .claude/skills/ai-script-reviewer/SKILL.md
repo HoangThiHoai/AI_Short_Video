@@ -298,3 +298,12 @@ khi người dùng không nhắc. Khi viết prompt mới, áp dụng ngay từ 
 ### 6.7 Sau khi tạo ảnh thử
 So từng yêu cầu trong prompt với ảnh, nêu mục đạt và chưa đạt. Nếu chỉ xem
 được ảnh cỡ nhỏ thì nói rõ.
+
+### 6.8 Nhép miệng phải khớp lời
+- Chuẩn so là tiếng thật trong clip: đo sóng âm rồi soát khung hình miệng cùng khoảng đó. Không chấm theo thời lượng đoán từ số tiếng.
+- Đạt khi miệng bắt đầu và dừng lệch tiếng không quá 0,2-0,3 giây.
+- Miệng đủ độ dài nhưng sớm hoặc muộn: dịch tiếng khi ghép, không tạo lại.
+- Miệng thiếu trong lúc đang có tiếng: tạo lại.
+- Ảnh đầu ở sẵn tư thế nói; không để nhân vật quay đầu trước hoặc trong câu.
+- Soát trước khi tạo (miễn phí): người nói ngẩng đầu, thấy trọn mõm, đầu rộng khoảng 1/3 khung, miệng đã hé; một câu ngắn (6 tiếng trở xuống an toàn hơn); trong lúc nói không có hành động khác. Thiếu điều nào thì sửa ảnh hoặc prompt trước, chưa tạo clip.
+- Prompt nói tả chuyển động hàm cụ thể (hàm dưới hạ rộng rồi khép ở từng tiếng), nói ngay từ đầu clip.

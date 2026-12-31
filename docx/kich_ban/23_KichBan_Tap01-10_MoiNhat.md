@@ -25,7 +25,7 @@ Cập nhật 28/12/2026. Tập 01 là bản v10, có chỉnh thời gian ghép n
 | Tập | Tên | Tục ngữ | Hook | Giây | Clip AI | Credit | Nguồn |
 |---|---|---|---|---|---|---|---|
 | 01 | Gái Lạng Sơn có gia phả | Có thực mới vực được đạo | Chữ "Chó Lạng Sơn về Bắc Ninh" ngay giây 0 | 49,8 | 13 | 66 | File 22, v10 (13/12) |
-| 02 | 8 anh em, mỗi Vèng giống mẹ | Con nhà tông không giống lông cũng giống cánh | Vèng nằm ngửa bất động | 38 | 7 | 31 | v4 (28/12), sửa từ file 18 |
+| 02 | 8 anh em, mỗi Vèng giống mẹ | Con nhà tông không giống lông cũng giống cánh | Mốc ăn lén, Vèng lăn ra | 38 | 9 | 43 | v4 (28/12), bản sản xuất 31/12 |
 | 03 | Mèo khen mèo dài đuôi | Mèo khen mèo dài đuôi | Vèng gầm gừ với "con chó lạ" trong mâm inox | 33 | 7 | 30 | v4 (28/12), sửa từ file 18 |
 | 04 | Vèng... bị gả về Bắc Ninh | Ở hiền gặp lành | "Vèng... bị gả đấy." | 37 | 8 | 34 | v4 (28/12), sửa từ file 18 |
 | 05 | Đi một ngày đàng, tìm một cái sàng | Đi một ngày đàng học một sàng khôn | Vèng hùng hổ lao ra cổng | 41 | 9 | 38 | v4 (28/12), sửa từ file 18 |
@@ -35,7 +35,7 @@ Cập nhật 28/12/2026. Tập 01 là bản v10, có chỉnh thời gian ghép n
 | 09 | Ăn chậm nhai kỹ | Ăn có nhai, nói có nghĩ | Mốc xì ăn như máy hút bụi | 46 | 9 | 41 | v4 (28/12), sửa từ file 18 |
 | 10 | Cuộc gọi về Lạng Sơn (kết mùa 1) | Uống nước nhớ nguồn | Chuông gọi video, hai đứa chụm đầu vào điện thoại | 43 | 9 | 39 | v4 (28/12), sửa từ file 18 |
 
-- Cả mùa: 88 clip AI, 390 credit ở 360p, chưa tính làm lại. Tập 02-09 mỗi tập tăng 1 credit vì clip slogan dài thêm 1 giây cho chữ "ỏỏỏ".
+- Cả mùa: 90 clip AI, 402 credit ở 360p, chưa tính làm lại. Tập 02-09 mỗi tập tăng 1 credit vì clip slogan dài thêm 1 giây cho chữ "ỏỏỏ".
 - Giây của Tập 01 là bản cắt mục tiêu (bản nháp đang dài 55 giây). Giây của Tập 02-10 là tổng độ dài các cảnh, chưa cắt.
 - Tập 01 có bản nháp, nhưng phải làm lại một số clip và thêm cảnh 8b. Tập 02-10 mới có kịch bản: chưa có prompt từng cảnh và chưa có clip. Bản v4 đang chờ bạn duyệt.
 - Bỏ khỏi bản gộp vì đã cũ hoặc không phải kịch bản: điểm review v2, bảng ngân sách, lịch 10-15/12 và danh sách việc cần làm của file 18. Các bản cũ hơn (file 03, 05, 10, 11, 13, 16, 17, 18, 19, 20, 21) đã được thay thế.
@@ -82,6 +82,44 @@ Cập nhật 28/12/2026. Tập 01 là bản v10, có chỉnh thời gian ghép n
 - Ký hiệu: 🗣 nhép miệng · 📢 người ngoài khung · 🛠 làm lúc ghép, 0 credit · (n) âm tiết.
 - Nhân vật và giọng: dùng mục 1.1 và 1.2 của Tập 01 cho mọi tập. Mốc xì nhỏ hơn Vèng nhưng chắc nịch, vòng cổ đỏ.
 - Slogan: ghép tiếng từ bản gốc `slogan_goc.wav` (Tập 01, mục 1.3) nếu khớp miệng, không khớp thì giữ tiếng của clip.
+
+### C2. Đã chốt khi làm Tập 01 (31/12), áp dụng cho mọi tập để không lặp lỗi
+
+**Quy trình**
+- Làm ảnh trước, duyệt xong mới làm video. Làm từng cảnh, chờ duyệt rồi mới sang cảnh sau. Video làm 360p, báo credit trước.
+- Bản không duyệt chuyển vào thùng rác Flow; chỉ giữ bản đã duyệt. Ghi mã ảnh/clip đã duyệt vào kịch bản.
+- Ghép riêng cảnh có hiệu ứng (bóng mây...) cho duyệt trước, duyệt rồi mới ghép cả tập.
+
+**Giọng và chế độ tạo**
+- Cảnh có thoại: chế độ **Thành phần**, gắn nhân vật của người đang nói (`Veng`/`Moc`, giọng `... (kunmankk)`) và ảnh đã duyệt. Không tả giọng bằng chữ thay cho giọng đã lưu.
+- Cảnh im: chế độ **Khung hình** (khoá đúng khung đầu nhưng không dùng được giọng đã lưu).
+- Prompt có thoại ghi `mouth opening wide on every syllable`, nói xong ngậm miệng; người nghe ngậm miệng.
+
+**Nhép miệng khớp lời** (đo lại 31/12 trên tiếng thật của clip cảnh 1, 2, 3, 4, 6, 8 Tập 02)
+- **Soát trước khi tạo clip** (miễn phí, đủ cả 5 mới bấm tạo):
+  1. Người nói ngẩng đầu, nhìn chính diện hoặc nghiêng 3/4, thấy trọn mõm; không nằm ngửa, không bị vật gì che.
+  2. Đầu người nói rộng ít nhất khoảng 1/3 khung hình.
+  3. Miệng trong ảnh đầu đã hé, thấy lưỡi hoặc răng.
+  4. Một câu, càng ngắn càng tốt (6 tiếng trở xuống là an toàn hơn).
+  5. Trong lúc nói không ai làm việc khác, máy đứng yên; hành động khác đặt sau câu.
+- **Mẫu prompt nói:** `[NGƯỜI NÓI] faces the camera and starts talking immediately: "[CÂU]". Big clear cartoon-style talking: the lower jaw drops wide open and closes again on every single word, tongue visible, from the first word to the last. The head angle stays steady. Only [NGƯỜI NÓI] speaks. After the line: [HÀNH ĐỘNG], mouth closed.` (điểm 2, 4 và mẫu này là suy từ vài clip, chưa kiểm chứng)
+- **Chuẩn so là tiếng trong clip**, không phải thời lượng đoán theo số tiếng. Đo sóng âm (đoạn nào có tiếng), rồi soát khung hình miệng cùng khoảng đó. Đạt khi miệng bắt đầu và dừng lệch tiếng không quá 0,2-0,3 giây.
+- **Miệng đúng nhưng lệch giờ** (đủ độ dài, sớm hoặc muộn): không tạo lại, dịch tiếng khi ghép (0 credit), ghi `lech_tieng` vào episode.yaml (âm là kéo tiếng sớm).
+- **Miệng thiếu trong lúc đang có tiếng** (khớp dưới khoảng 70%): tạo lại.
+- Ảnh đầu ở sẵn tư thế nói, đầu không quay trước hoặc trong câu (cảnh 3: quay đầu ở giây đầu nên miệng hụt mất 0,5 giây đầu câu).
+- Prompt ghi `the mouth moves exactly while the voice is heard`. Ghi số lần mở miệng hay số giây không bảo đảm Flow làm đúng, nên luôn phải đo sau khi tạo.
+
+**Liền mạch**
+- Cùng bối cảnh thì khung đầu phải khớp khung cuối cảnh trước: vị trí đứng, góc máy, đạo cụ. Máy đứng yên, không phóng, `no new objects appear`.
+- Đạo cụ chỉ có một (ví dụ bát cơm) thì ghi rõ "only ONE, never a second"; con đi tới ăn phải đi tới **đúng cái đó**, không ghi "đi tới bên cạnh".
+- Không để chó sát mép khung (dễ bị cắt). Hai chó không chạm nhau nếu kịch bản không yêu cầu.
+- Mốc đứng phía sau thì vẫn phải to, gần bằng Vèng trên khung (không để bé tí); vị trí xuất phát ghi rõ (ví dụ ở cửa bếp).
+- Gắn thêm nhân vật vào cảnh nhiều chó mà Flow vẽ lại nền thì bỏ bớt, chỉ giữ ảnh và người nói.
+
+**Ghép**
+- 2 giây đầu có chữ tên tập và câu hook.
+- Hồi ức về Gè hiện trong **bóng mây suy nghĩ** bay ra từ đầu Vèng.
+- Dấu ✦ ở góc dưới phải: cúp khoảng 10% phía dưới, nên không đặt chi tiết quan trọng sát đáy. Khi đăng bật nhãn "nội dung do AI tạo".
 
 | Ký hiệu | Bối cảnh | Prompt |
 |---|---|---|
@@ -476,25 +514,200 @@ shots:
 <a id="tap02"></a>
 ## TẬP 02: "8 ANH EM, MỖI VÈNG GIỐNG MẸ"
 
-*Bản v4 ngày 28/12 (bối cảnh nhà quê), sửa từ bản v3 trong `18_KichBan_Tap02-10_v3.md`.*
+*Bản v4 ngày 28/12 (bối cảnh nhà quê), bổ sung bản sản xuất ngày 31/12 theo mẫu và những gì đã chốt ở Tập 01. Chưa có ảnh, clip nào được duyệt.*
 
-Tục ngữ: Con nhà tông không giống lông cũng giống cánh. Hook: Vèng nằm ngửa bất động.
+Tục ngữ: *Con nhà tông không giống lông cũng giống cánh*. Hook: Mốc xì đang ăn lén thì Vèng lăn đùng ra.
 
-| # | Bối cảnh | Hình và hành động | Ai nói | Lời | Giây | Cr |
-|---|---|---|---|---|---|---|
-| 1 | SÂN | Vèng nằm ngửa phơi bụng, bốn chân chổng trời, bất động. Mốc xì thò mặt qua khe hai cánh cổng gỗ hé, mắt mở to | 🗣 Mốc xì | "Vèng chết rồi à?!" (4) | 4 | 4 |
-| 2 | SÂN | Cận Vèng vẫn nằm ngửa, mở đúng một mắt | 🗣 Vèng | "Vèng đang ngủ kiểu mẹ." (5) | 4 | 4 |
-| 3 | CỔNG | Mốc xì nghiêng đầu, nhướng mày | 🗣 Mốc xì | "Ngủ kiểu mẹ là sao?" (5) | 4 | 4 |
-| 4 | SÂN | Vèng lật người ngồi dậy, hất cằm | 🗣 Vèng | "Tám đứa, chỉ Vèng giống mẹ!" (6) | 5 | 5 |
-| 5 | 🛠 Thẻ doodle | 8 cún vẽ tay: 7 con đen, vện, khoang, 1 con vàng có vương miện | — | "ting" | 2 | 0 |
-| 6 | SÂN | Mốc xì đã lách qua khe cổng gỗ vào sân, lưng dính mấy cọng rơm, ngửi Vèng từ đầu đến đuôi | 🗣 Mốc xì | "Giống ở chỗ nào?" (4) | 4 | 4 |
-| 7 | 🛠 Chia đôi | Trái: ảnh thật Gè hồi bé ngủ ngửa (gà mẹ 2.jpg). Phải: khung cảnh 1 | — | "bụp" | 2 | 0 |
-| 8 | SÂN | Mốc xì gật gù, mặt phục | 🗣 Mốc xì | "Ừ. Giống như đúc." (4) | 4 | 4 |
-| 9 | 🛠 Thẻ tục ngữ | "Con nhà tông, không giống lông cũng giống cánh" | — | — | 3 | 0 |
-| 10 | SÂN | Vèng nằm ngửa lại, nghiêng đầu nói với máy. Sát bên, ở rìa khung, Mốc xì nằm ngửa bắt chước, lật mãi không được, ngậm miệng | 🗣 Vèng | "Cuộc đời mà... cứ sống đi... ỏỏỏ!" (7) | 6 | 6 |
-7 clip AI, **31 cr**.
+**Nối từ Tập 01:** khung đầu tiên của tập này chính là khung cuối Tập 01 (`docx/tham_chieu/tap01_khung_cuoi.png`): Mốc xì đang cắm đầu ăn lén bát cơm, Vèng đứng phía sau. Vèng nhìn xuống, thấy cơm mình bị ăn thì lăn đùng ra nằm ngửa, bất động. Mốc ngẩng lên, mõm dính cơm, tưởng Vèng chết. Gè ngủ ngửa trong mây nối tiếp hồi ức về mẹ ở Tập 01 cảnh 4.
 
-**Thumbnail:** Cảnh 1: Vèng ngửa bụng, bốn chân chổng trời. Chữ chính: "VÈNG CHẾT RỒI À?!", chữ phụ: "Vèng & Mốc xì".
+### 1. Thiết lập chung
+
+- **Tạo hình, giọng, macro:** dùng mục 1.1, 1.2, 1.4 của Tập 01. Giọng đã lưu `Veng (kunmankk)`, `Moc xi (kunmankk)`. Áp dụng mục C2.
+- **Bối cảnh:** BẾP của Tập 01 cảnh 11 (bếp củi và nồi đen bên trái, nia treo tường, bó củi ở góc, cửa bếp bên phải, nền gạch đỏ, bát inox giữa tiền cảnh), ánh sáng CHIỀU, KHÔNG NGƯỜI. Chỉ một cái bát: cảnh 0 còn đầy cơm như cuối Tập 01, từ cảnh 1 chỉ còn ít cơm.
+- **Sơ đồ (nhìn từ máy):** bát ở giữa tiền cảnh · Vèng đứng rồi nằm ngay sau bát · Mốc bên phải, đúng chỗ đang ăn ở cuối Tập 01.
+- **Máy:** đứng yên, cùng góc với Tập 01 cảnh 11, hơi chúc xuống để thấy cả Vèng nằm và bát. Không để chi tiết quan trọng sát 10% đáy khung.
+
+### 2. Mạch truyện (đọc nhanh)
+1. Mốc xì đang ăn lén, Vèng thấy thì lăn ra nằm ngửa (0). Mốc ngẩng lên: "Vèng chết rồi à?!" (1). Vèng mở một mắt: "Vèng đang ngủ kiểu mẹ." (2)
+2. Mốc: "Ngủ kiểu mẹ là sao?" (3). Vèng ngồi dậy khoe: "Tám đứa, chỉ Vèng giống mẹ!" (4). Thẻ doodle 8 cún (5).
+3. Mốc ngửi Vèng: "Giống ở chỗ nào?" (6). Bóng mây: Gè hồi bé ngủ ngửa (7). Mốc phục: "Ừ. Giống như đúc." (8)
+4. Vèng nói câu tục ngữ (9). Vèng nằm ngửa lại, đọc slogan; Mốc bắt chước mà lật không được (10).
+
+### 3. Bảng cảnh và thời gian
+
+Giây "trong tập" là mục tiêu cắt; khi ghép đặt lại theo số đo thật từng clip.
+
+| # | Trong tập | Dài | Bối cảnh | Người nói | Lời (âm tiết) | Clip | Cr | Chế độ |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 0:00 - 0:03 | 3s | BẾP, nối Tập 01 | — | — (nhai tóp tép, "bịch") | 4s | 4 | Khung hình, khung đầu = khung cuối Tập 01 |
+| 1 | 0:03 - 0:06 | 3s | BẾP, toàn | Mốc xì | "Vèng chết rồi à?!" (4) | 4s | 4 | Thành phần, `Moc` |
+| 2 | 0:06 - 0:09 | 3s | BẾP, cận Vèng nằm | Vèng | "Vèng đang ngủ kiểu mẹ." (5) | 4s | 4 | Thành phần, `Veng` |
+| 3 | 0:09 - 0:12 | 3s | BẾP, cận Mốc | Mốc xì | "Ngủ kiểu mẹ là sao?" (5) | 4s | 4 | Thành phần, `Moc` |
+| 4 | 0:12 - 0:16 | 4s | BẾP, Vèng ngồi dậy | Vèng | "Tám đứa, chỉ Vèng giống mẹ!" (6) | 5s | 5 | Thành phần, `Veng` |
+| 5 | 0:16 - 0:18 | 2s | Thẻ doodle | — | "ting" | — | 0 | Ghép |
+| 6 | 0:18 - 0:21 | 3s | BẾP, hai đứa | Mốc xì | "Giống ở chỗ nào?" (4) | 4s | 4 | Thành phần, `Moc` |
+| 7 | 0:21 - 0:23 | 2s | Bóng mây hồi ức | — | "ting", "bụp" | — | 0 | Ghép |
+| 8 | 0:23 - 0:26 | 3s | BẾP, hai đứa | Mốc xì | "Ừ. Giống như đúc." (4) | 4s | 4 | Thành phần, `Moc` |
+| 9 | 0:26 - 0:31 | 5s | BẾP, hai đứa | Vèng | "Con nhà tông, không giống lông cũng giống cánh" (9) | 6s | 6 | Thành phần, `Veng` |
+| 10 | 0:31 - 0:38 | 7s | BẾP, hai đứa nằm ngửa | Vèng | "Cuộc đời mà... cứ sống đi... ỏỏỏ!" (7) | 8s | 8 | Thành phần, `Veng` |
+
+**Tổng: khoảng 38 giây sau khi cắt, 9 clip AI, 43 credit ở 360p** (chưa tính làm lại).
+
+### 4. Kịch bản chi tiết: hình, hành động, biểu cảm theo nhịp
+
+Quy ước: **rồi** = làm sau; **cùng lúc** = đồng thời. Giây tính trong clip Flow. Ảnh tạo trước (0 credit), duyệt theo thứ tự A → F, ảnh sau tham chiếu ảnh trước.
+
+#### Cảnh 0 (clip 4s, im) – Nối Tập 01: bị ăn lén cơm
+- 0,0-1,5: đúng khung cuối Tập 01; Mốc cắm đầu ăn, Vèng há miệng cười rồi ngậm lại, nhìn xuống bát.
+- 1,5-2,5: Vèng mở to mắt.
+- 2,5-4,0: Vèng lăn đùng ra sau bát, nằm ngửa, bốn chân chổng trời. Mốc vẫn ăn, chưa biết.
+
+**Ảnh cảnh 0 đã duyệt (31/12):** dựng nét lại từ `tap01_khung_cuoi.png` trên Flow, tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `6f1a6595-aad5-428b-b79f-37fb447e0ad5`, 0 credit; bản xem `docx/tham_chieu/tap02/canh0.jpg`.
+Video: `Start exactly from the uploaded frame, static camera, no new objects, only ONE bowl. The brindle puppy keeps eating rice from the bowl. The ginger dog closes her mouth, looks down at the bowl, her eyes go wide, then she flops over onto her back behind the bowl, all four paws in the air, and stays completely still. The puppy keeps eating. No speech, only chewing and a soft thud. No people. No subtitles.`
+**Clip cảnh 0 đã duyệt (31/12):** Omni 1.2 Flash 360p 4s, khung đầu = ảnh cảnh 0, mã `be5c63e6-0d78-4a22-95bc-358de07c38ba`, 4 credit.
+
+#### Cảnh 1 (clip 4s) – Mốc: "Vèng chết rồi à?!"
+- 0,0-0,5: Vèng nằm ngửa sau bát, bất động. Mốc ngẩng lên khỏi bát, mõm dính hạt cơm.
+- 0,5-2,8: Mốc nhìn xuống Vèng (không nhìn máy), ghé mõm lại, mắt mở to, nói hốt hoảng, miệng mở đủ 4 lần.
+- 2,8-4,0: Mốc ngậm miệng, nghiêng tai. Vèng vẫn không nhúc nhích.
+
+Ảnh A (dựng từ khung cuối clip 0): `Same kitchen, same camera angle and light. Only ONE steel bowl in the foreground with a little rice left. [VÈNG] lies on her back just behind the bowl, belly up, all four paws in the air, eyes closed, mouth closed. [MỐC XÌ] stands on the right, head lifted from the bowl, a few white rice grains stuck on his muzzle, eyes wide, mouth closed. No other animals.`
+**Ảnh cảnh 1 đã duyệt (31/12):** dựng từ ảnh cảnh 0 đã duyệt, mã `ea7459e0-1ad3-49e3-91d1-c2803df5a918`, 0 credit; bản xem `docx/tham_chieu/tap02/canh1.jpg`.
+Video: `Keep the exact set and framing of the uploaded image, static camera, no new objects. Vèng lies on her back behind the bowl, completely still, eyes closed, mouth closed. Mốc xì (the Moc character) turns his head down toward Vèng and keeps looking at her for the whole clip, never at the camera. First half second: he jerks back, eyes wide open, brows raised, ears flicking. Then, leaning his muzzle toward Vèng's face, he speaks in his own saved voice, panicking, high and fast-rising, four separate syllables with one wide open-and-close of the mouth for each: "Vèng chết rồi à?!" After the line his mouth half closes, he tilts his head, still staring at her. Only Mốc xì speaks. No licking. No people. No subtitles, no text on screen.`
+**Ảnh đầu mới cho clip cảnh 1 đã duyệt (31/12):** Mốc cúi đầu nhìn Vèng, mã `60b59f7b-91fd-4825-9626-8eb2e75615ad`, 0 credit; bản xem `docx/tham_chieu/tap02/canh1_v2.jpg`. Lý do: 2 clip từ ảnh cũ đều chưa đạt (clip `17afc155-5d4a-4af1-ab8d-be9b5882069c`: Mốc quay vào máy khi nói).
+**Clip cảnh 1 đã duyệt (31/12):** từ ảnh đầu mới, Thành phần + `Moc`, mã `ac9efdcd-10c2-453c-a543-dc6182cc65da`, 4 credit. Mốc không nhìn máy.
+
+#### Cảnh 2 (clip 4s) – Vèng: "Vèng đang ngủ kiểu mẹ."
+- 0,0-0,5: cận Vèng vẫn nằm ngửa, mắt nhắm.
+- 0,5-3,0: mở **đúng một mắt** **rồi** nói đều đều, mặt tỉnh bơ.
+- 3,0-4,0: nhắm mắt lại, ngậm miệng.
+
+Ảnh B (từ ảnh A): `Close-up of the same [VÈNG] from image A, same kitchen and light, still lying on her back, head and chest filling the frame, both eyes closed, mouth closed.`
+**Ảnh cảnh 2 đã duyệt (31/12):** dựng từ ảnh cảnh 1 đã duyệt, mã `45e3d34f-6f96-4064-87f8-cf108b60a0d1`, 0 credit; bản xem `docx/tham_chieu/tap02/canh2.jpg`.
+Video: `Keep the exact framing, static camera. Vèng lies on her back. She opens exactly one eye, then starts speaking within the first second in her own saved voice, flat and lazy, mouth opening wide on every syllable: "Vèng đang ngủ kiểu mẹ." Only Vèng speaks. Then she closes the eye and her mouth. No other dog visible. No people. No subtitles.`
+**Clip cảnh 2 đã duyệt (31/12):** Thành phần (ảnh đầu mới) + `Veng`, mã `79bd7545-ee36-49d8-a013-f94054e8db66`, 4 credit. Clip cũ `b8b9986f` không đạt, đã bỏ vào thùng rác.
+**Ảnh đầu mới cho clip cảnh 2 đã duyệt (31/12):** đầu nghiêng, hé một mắt, mã `ec24cef4-b35e-4be3-bcd1-e5227e7cddc9`, 0 credit; bản xem `docx/tham_chieu/tap02/canh2_v2.jpg`.
+
+#### Cảnh 3 (clip 4s) – Mốc: "Ngủ kiểu mẹ là sao?"
+- 0,0-0,5: Mốc nghiêng đầu, nhướng một bên mày.
+- 0,5-3,0: hỏi, lên giọng ở "sao".
+- 3,0-4,0: giữ đầu nghiêng, ngậm miệng.
+
+Ảnh C (từ ảnh A): `Close-up of the same [MỐC XÌ] in the same kitchen, rice grains still on his muzzle, face filling the upper half of the frame, mouth closed. No other animals.`
+**Ảnh cảnh 3 đã duyệt (31/12):** dựng từ ảnh cảnh 1 đã duyệt, mã `3b2297f5-1423-4025-89cf-b3e464013d4e`, 0 credit; bản xem `docx/tham_chieu/tap02/canh3.jpg`.
+Video: `Keep the exact framing, static camera. Mốc xì (the Moc character) tilts his head, raises one eyebrow and starts speaking within the first second in his own saved voice, puzzled, rising on the last word, mouth opening wide on every syllable: "Ngủ kiểu mẹ là sao?" Only Mốc xì speaks. Then mouth closed. No people. No subtitles.`
+**Clip cảnh 3 đã duyệt (31/12):** Thành phần + `Moc`, mã `30f3b53b-8ec1-43be-b467-8be36837d237`, 4 credit. Miệng chỉ mở khoảng 0,5 giây.
+
+#### Cảnh 4 (clip 5s) – Vèng: "Tám đứa, chỉ Vèng giống mẹ!"
+- 0,0-1,0: Vèng đã ngồi dậy sau bát (cắt thẳng sang tư thế ngồi), chớp mắt.
+- 1,0-4,0: hất cằm **cùng lúc** nói tự hào, ngắt sau "Tám đứa".
+- 4,0-5,0: đuôi vẫy 1 cái, ngậm miệng.
+
+Ảnh D (từ ảnh A): `Same kitchen, same camera, same bowl. [VÈNG] still lies on her back behind the bowl, eyes open, about to roll over. No other animals.`
+**Ảnh cảnh 4 đã duyệt (31/12):** Vèng đã ngồi dậy sau bát; dựng từ ảnh cảnh 1 kèm nhân vật `Veng`, mã `342cc1d8-cb7c-415b-9549-f7d9def12223`, 0 credit; bản xem `docx/tham_chieu/tap02/canh4.jpg`.
+Video: `Keep the same set and static camera. Vèng is sitting behind the bowl, lifts her chin and speaks in her own saved voice, proud, pausing after the first two words, mouth opening wide on every syllable: "Tám đứa, chỉ Vèng giống mẹ!" Only Vèng speaks. Then her tail wags once, mouth closed. No other animals. No people. No subtitles. The mouth moves exactly while the voice is heard: it starts opening on the first syllable and closes after the last one, head still while speaking.`
+**Clip cảnh 4 đã duyệt (31/12):** Thành phần + `Veng`, 5 giây, mã `ef147347-03a0-4300-b998-2eaca7bfbbe8`, 5 credit. Miệng cử động từ khoảng 0,7 đến 3,1 giây.
+
+#### Cảnh 5 (ghép 2s) – Thẻ doodle 8 cún
+8 cún vẽ tay: 7 con đen, vện, khoang; 1 con vàng đội vương miện. Vẽ lúc ghép, không để Flow vẽ. Tiếng "ting" khi vương miện hiện.
+**Thẻ cảnh 5 đã duyệt (31/12):** `output/the_canh5.mp4` (2,4 giây, dựng bằng `output/the_canh5.py`, nền là ảnh cảnh 4, 0 credit); bản xem `docx/tham_chieu/tap02/canh5_the.jpg`.
+
+#### Cảnh 6 (clip 4s) – Mốc: "Giống ở chỗ nào?"
+- 0,0-0,5: Mốc ghé mũi gần Vèng, giữ yên. Vèng ngồi yên.
+- 0,5-2,5: Mốc hỏi, mặt nghi ngờ, đầu không cử động.
+- 2,5-4,0: ngậm miệng, ngửi một cái.
+
+Ảnh E (từ ảnh D): `Same kitchen, same camera, same bowl in the foreground. [VÈNG] sits behind the bowl, mouth closed. [MỐC XÌ] stands just to her right, a few rice grains on his muzzle, nose near her head, not touching her. Mốc xì is about 70-75% of Vèng's height and stocky, fully inside the frame.`
+**Ảnh cảnh 6 đã duyệt (31/12):** dựng từ ảnh cảnh 4 đã duyệt kèm nhân vật `Moc`, mã `3ec0b54a-52cd-4708-8d64-08e5047c4ea1` (bản làm lại: Mốc to gần bằng Vèng, đứng bên phải khung), 0 credit; bản xem `docx/tham_chieu/tap02/canh6.jpg`.
+Video: `Keep the exact framing and set, static camera, no new objects. Exactly two dogs. Mốc xì (the Moc character) keeps his head still with his nose near her, not touching her, and speaks in his own saved voice, doubtful, mouth opening wide on every syllable: "Giống ở chỗ nào?" Only Mốc xì speaks. After the line he sniffs her once. Vèng sits still, mouth closed. No people. No subtitles. The mouth moves exactly while the voice is heard: it starts opening on the first syllable and closes after the last one, head still while speaking.`
+**Clip cảnh 6 đã duyệt (31/12):** Thành phần + `Moc`, 4 giây, mã `104039ac-16bd-44cb-af00-6f6beec28a43`, 4 credit. Miệng cử động từ khoảng 0,7 đến 2,1 giây.
+
+#### Cảnh 7 (ghép 2s) – Bóng mây hồi ức
+Trên khung cảnh 6 (dừng hình, hai đứa đang ngồi): bong bóng nhỏ bay từ đầu Vèng, mây mở ra ảnh Gè hồi bé ngủ ngửa (`ge_ngu_ngua_2.jpg`), "ting", rồi mây vỡ "bụp". Cùng kiểu mây với `output/may_canh4.py`.
+Ảnh mây (nếu không có ảnh thật `gà mẹ 2.jpg`): tạo từ nhân vật `VengMe`: `Photorealistic candid photo of this exact ginger-tan dog as a tiny puppy, sleeping on her back on a red brick yard, belly up, paws relaxed in the air. No people, no text.`
+
+**Ảnh Gè hồi bé cho bóng mây đã duyệt (31/12):** mã `f5413b9c-3814-4fda-8d0d-f3c13648d7e1`, 0 credit; bản xem `docx/tham_chieu/tap02/canh7_ge_be.jpg`.
+**Cảnh mây đã duyệt (31/12):** `output/canh7_may.mp4` (2,3 giây, dựng bằng `output/canh7_may.py`, 0 credit); bản xem `docx/tham_chieu/tap02/canh7_may.jpg`.
+
+#### Cảnh 8 (clip 4s) – Mốc: "Ừ. Giống như đúc."
+- 0,0-0,5: Mốc nhìn Vèng.
+- 0,5-2,8: nói chậm, mặt phục, ngắt sau "Ừ", đầu không cử động.
+- 2,8-4,0: gật gù, ngậm miệng.
+
+Ảnh: dựng từ ảnh cảnh 6, Mốc rụt mũi lại, mặt phục.
+**Ảnh cảnh 8 đã duyệt (31/12), dùng cả cho cảnh 9:** mã `b9af9217-6d21-4e78-bbd3-86430e498722`, 0 credit; bản xem `docx/tham_chieu/tap02/canh8.jpg`.
+Video: `Keep the exact framing and set, static camera. Exactly two dogs. Mốc xì (the Moc character) speaks in his own saved voice, impressed, pausing after the first word, mouth opening wide on every syllable: "Ừ. Giống như đúc." Only Mốc xì speaks. After the line he nods slowly. Vèng sits still, mouth closed. No people. No subtitles. The mouth moves exactly while the voice is heard: it starts opening on the first syllable and closes after the last one, head still while speaking.`
+**Clip cảnh 8 đã duyệt (31/12):** Thành phần + `Moc`, 4 giây, mã `337c4388-64f8-4143-bc6e-22c402711321`, 4 credit. Chưa đạt: miệng chỉ mở khoảng 0,75 giây, chia hai đoạn.
+
+#### Cảnh 9 (clip 6s) – Vèng: "Con nhà tông, không giống lông cũng giống cánh"
+- 0,0-0,5: Vèng hếch cằm, nhìn máy. Mốc ngồi bên, ngậm miệng.
+- 0,5-4,5: nói chậm, đắc ý, ngắt sau "Con nhà tông".
+- 4,5-6,0: gật đầu 1 cái, ngậm miệng.
+
+Câu này 9 âm tiết, dài hơn mức 7 âm tiết của series (tục ngữ, giữ nguyên lời).
+Ảnh: dùng ảnh cảnh 8. Ghép: chữ tục ngữ hiện cùng lúc Vèng nói.
+Video: `Keep the exact framing and set, static camera, no new objects. Exactly two dogs. Vèng (the Veng character) lifts her chin, looks at the camera and speaks in her own saved voice, proud and unhurried, pausing after the third word, mouth opening wide on every syllable: "Con nhà tông, không giống lông cũng giống cánh." Only Vèng speaks. Then she nods once, mouth closed. The puppy stays still, mouth closed. No people. No subtitles, no text on screen. The mouth moves exactly while the voice is heard: it starts opening on the first syllable and closes after the last one, head still while speaking.`
+
+**Clip cảnh 9 đã duyệt (31/12):** tài khoản hoaihet0906, mã `fb6552b8-9a12-4860-bd4f-d6ef84dce055`, 6 giây, 360p, 6 credit, ảnh đầu `tap02/canh8.jpg`. Tiếng 1,4-4,5 giây; miệng mở ít hơn tiếng, người dùng vẫn duyệt.
+
+#### Cảnh 10 (clip 8s) – Slogan, Mốc bắt chước
+Nối liền cảnh 9 (Vèng đang ngồi, Mốc đang đứng), chia 2 clip để hành động không chen vào lúc nói:
+- **10a (4s, không thoại, chế độ Khung hình):** đầu `tap02/canh8.jpg`, cuối ảnh cảnh 10 mới. Vèng hạ người nằm sấp, Mốc đổ người nằm ngửa.
+- **10b (6s, thoại, chế độ Thành phần):** bắt đầu từ ảnh cảnh 10 mới. Vèng nói slogan ngay từ đầu, Mốc nằm yên; nói xong Vèng híp mắt, Mốc cố lật người rồi bỏ cuộc.
+
+Ảnh cảnh 10 mới: tài khoản hoaihet0906, mã `a592a7a6-5147-4696-ac3a-4af76af2267b`, 0 credit.
+
+Video 10a: `Static camera, same kitchen and same bowl, exactly two dogs. Smooth natural movement from the first frame to the last: the ginger-tan dog lowers herself from sitting onto her belly with her head up, while the brindle puppy flops down and rolls onto his back beside her. Both mouths stay closed until the end pose. No speech, no music, no people, no text.`
+
+**Clip 10a đã duyệt (31/12):** hoaihet0906, mã `a09528b2-6774-41d2-a1d4-849aea16ac3e`, 4 giây, 360p, 4 credit, không thoại.
+
+Ảnh F (từ ảnh A, thay bản Vèng nằm ngửa): `Same kitchen, same bowl, camera closer and lower. [VÈNG] lies on her belly behind the bowl, head upright facing the camera, head large in the frame (about one third of the frame width), mouth slightly open with the tongue visible as if mid-word, soft floppy folded ears. [MỐC XÌ] lies on his back to the right, mouth closed, whole body inside the frame, not touching her. Exactly two dogs.`
+**Ảnh cảnh 10 cũ (không dùng cho clip nói, Vèng nằm ngửa che miệng):** dựng từ ảnh cảnh 1 đã duyệt, mã `200748c2-c422-4515-8362-e4ab3d97ab99`, 0 credit; bản xem `docx/tham_chieu/tap02/canh10.jpg`.
+Video: `Keep the exact framing and set of the uploaded image, static camera, no new objects. Exactly two dogs. Vèng (the Veng character, ginger-tan, lying on her belly) faces the camera and starts talking immediately in her own saved voice, cheerful and unhurried: "Cuộc đời mà... cứ sống đi... ỏỏỏ!" Big clear cartoon-style talking: the lower jaw drops wide open and closes again on every single word, tongue visible, and stays wide open through the long "ỏỏỏ". The head angle stays steady. Only Vèng speaks. The brindle puppy lies on his back completely still, mouth closed, while she talks. After the line Vèng closes her mouth with a happy squint and the puppy tries to roll over and gives up, mouth closed. No people. No music. No subtitles.`
+
+### 4b. Đo khớp miệng với tiếng (31/12, giây trong clip)
+
+| Cảnh | Có tiếng | Miệng mở | Xử lý khi ghép |
+|---|---|---|---|
+| 1 | 1,2 - 2,1 | 1,2 - 2,05 | Khớp |
+| 2 | 0,9 - 2,5 | 0,9 - 2,5 | Khớp |
+| 3 | 0,4 - 1,6 | 0,9 - 1,3 | Lệch, đã duyệt; dịch tiếng không chữa hết |
+| 4 | 0,7 - 3,2 | 0,7 - 3,1 | Khớp |
+| 6 | 1,3 - 2,2 | 0,9 - 2,0 | Kéo tiếng sớm 0,4 giây |
+| 8 | 0,7 - 1,1 và 2,0 - 2,6 | 0,65 - 1,05 và 2,1 - 2,35 | Khớp, hụt nhẹ cuối câu |
+| 9 | 1,4 - 4,5 | rõ quanh 1,7 - 2,0; 2,6 - 2,7; 4,0 | Miệng thiếu, đã duyệt |
+
+### 5. Thumbnail
+Cảnh 1: Vèng ngửa bụng, bốn chân chổng trời bên bát cơm, Mốc dính cơm trên mõm. Chữ chính: "VÈNG CHẾT RỒI À?!", chữ phụ: "Vèng & Mốc xì".
+
+### 6. Việc cần làm (theo thứ tự)
+
+| # | Việc | Credit |
+|---|---|---|
+| 1 | Làm clip 0 trước (nối Tập 01), rồi tạo và duyệt ảnh A-F, ảnh mây | 4 |
+| 2 | Làm clip 1, 2, 3, 4, 6, 8, 9, 10, duyệt từng clip, ghi mã vào đây | 39 |
+| 3 | Vẽ thẻ doodle; ghép riêng cảnh mây cho duyệt | 0 |
+| 4 | Ghép cả tập: 2 giây đầu hiện "TẬP 2 – 8 anh em, mỗi Vèng giống mẹ" và hook "Vèng chết rồi à?!" (ngay từ cảnh 0) | 0 |
+
+### 7. episode.yaml
+```yaml
+ten: "8 anh em, mỗi Vèng giống mẹ"
+tieu_de: {chu: "TẬP 2", phu: "8 anh em, mỗi Vèng giống mẹ", tu: 0.0, den: 2.0}
+chuyen_canh: 0.12
+thumbnail: {shot: 1, chu: "VÈNG CHẾT RỒI À?!", phu: "Vèng & Mốc xì"}
+shots:
+  - {id: 0, noi_tap_truoc: tap01_khung_cuoi.png, hook: true, dai: 3.0}
+  - {id: 1, giong: moc, loi: "Vèng chết rồi à?!", dai: 3.0}
+  - {id: 2, giong: veng, loi: "Vèng đang ngủ kiểu mẹ.", dai: 3.0}
+  - {id: 3, giong: moc, loi: "Ngủ kiểu mẹ là sao?", dai: 3.0}
+  - {id: 4, giong: veng, loi: "Tám đứa, chỉ Vèng giống mẹ!", dai: 4.0}
+  - {id: 5, the: doodle_8_cun, dai: 2.0}
+  - {id: 6, giong: moc, loi: "Giống ở chỗ nào?", dai: 3.0, lech_tieng: -0.4}
+  - {id: 7, may_nghi: ge_ngu_ngua_2.jpg, dai: 2.0}
+  - {id: 8, giong: moc, loi: "Ừ. Giống như đúc.", dai: 3.0}
+  - {id: 9, giong: veng, loi: "Con nhà tông, không giống lông cũng giống cánh", chu: tuc_ngu, dai: 5.0}
+  - {id: 10, giong: veng, loi: "Cuộc đời mà... cứ sống đi... ỏỏỏ!", cau_cua_mieng: true, dai: 7.0}
+```
 
 ---
 
