@@ -299,6 +299,7 @@ Video: `Keep the exact framing: Vèng sits in the brick lane in front of her old
 Mây (ghép, 0 credit): H1 = ảnh thật `gè mẹ lớn.jpg`, H2 = ảnh thật `gà mẹ 1.jpg`. Mây lớn, đặt ở khoảng trời trống.
 
 **Clip cảnh 4 đã duyệt (28/12):** bản 360p, 7 giây, 7 credit. Chế độ **Thành phần** (nhân vật `Veng`, giọng `Veng (kunmankk)`, kèm ảnh cảnh 4 đã duyệt). Trên Flow tài khoản hoaihet0906, dự án "Tháng 12 28 - 15:16", mã `b15b6623-eee0-4fa0-8ae3-40f4e56d1349`; chưa tải về máy.
+**Bóng mây đã duyệt (31/12):** ghép bằng `output/may_canh4.py`; ảnh trong mây ở `docx/tham_chieu/ge_me/` (`ge_dep.jpg` lấy từ nhân vật `VengMe`, `ge_ngu.jpg` tạo trên Flow từ ảnh đó, mã `728b613c-78f1-43db-8956-7a01b7eceeb0`, 0 credit), dùng thay `gè mẹ lớn.jpg` và `gà mẹ 1.jpg`. Ghép cả tập: `output/ghep_tap01.py`.
 **Lưu ý khi ghép:** clip không có nhịp trợn mắt, cụp tai, tắt cười ở 5,0-5,6. Lúc mây vỡ, thêm tiếng "bụp" và phóng to nhanh vào mặt Vèng. Dấu ✦ góc dưới phải cần cúp hoặc che.
 
 #### Cảnh 5 (clip 5s) – "Ngủ thè lưỡi là nghỉ dưỡng!"
@@ -376,6 +377,10 @@ Khung đầu: cùng gian bếp và góc máy cảnh 9b; bát inox có cơm ở g
 - 1,5-3,5: Vèng vẫn đi, to dần trong khung, nói "Cuộc đời mà... cứ sống đi... ỏỏỏ!" (ỏ kéo dài, mắt híp vui).
 - 3,5-5,0: Mốc lon ton từ cửa thẳng tới bát ở giữa nền.
 - 5,0-8,0: Mốc cúi đầu ăn cơm **cùng lúc** Vèng tiếp tục đi tới, không biết gì.
+
+**Clip cảnh 11 đã duyệt (31/12):** 360p, 8 giây, 8 credit. Chế độ **Khung hình** (khung đầu là ảnh `df92125d`). Trên Flow tài khoản hoaihoai0906, dự án "Tháng 12 09 - 08:52", mã `b3a703b5-2590-49a6-849d-2a1fa478d1eb`; chưa tải về máy. Trong clip duyệt, Vèng đứng tại chỗ sau bát (không đi về phía máy như nhịp ghi ở trên); Mốc đi từ phía sau bên phải tới ăn đúng bát đó.
+
+Khi ghép: tiếng của clip này do Flow tự tạo, không phải giọng `Veng (kunmankk)` đã lưu. Đề xuất thay bằng tiếng câu "Cuộc đời mà..." từ clip `d4ba2c66-c0b3-4f1c-b722-604c1a9ac1ff` (giọng `Veng (kunmankk)`, cùng dự án; không duyệt hình, chỉ lấy tiếng), rồi chỉnh cho khớp miệng. Các clip cảnh 11 còn lại đã chuyển vào thùng rác Flow ngày 31/12. Giây cuối Vèng há miệng thêm; nếu nghe thừa tiếng thì cắt. Chưa nghe kiểm tra tiếng.
 
 Video (prompt chị gửi 10/12, đã sửa vị trí bát theo ảnh mới; bản v2 quay theo prompt cũ):
 ```
